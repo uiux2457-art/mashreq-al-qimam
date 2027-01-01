@@ -652,6 +652,9 @@
 .sent button {
   text-decoration: underline;
 }
+footer .brand .ms-logo {
+  filter: brightness(0) invert(1);
+}
 footer {
   padding: 5.5vw var(--gutter) 3.25vw;
   background: var(--ink);
