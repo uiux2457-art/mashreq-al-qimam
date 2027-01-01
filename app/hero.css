@@ -531,3 +531,34 @@
     bottom: 100%;
   }
 }
+
+/* Keep the mobile skyline and the masked tower in their native proportions. */
+@media (max-width: 1024px), (orientation: portrait) {
+  .sky, .city, .near {
+    inset-inline: 0;
+    background-size: cover;
+    background-position: center bottom;
+  }
+  .tower {
+    left: 50%;
+    top: auto;
+    bottom: 0;
+    height: 76%;
+    width: auto;
+    aspect-ratio: 210 / 751;
+  }
+}
+@media (orientation: portrait) {
+  .tower {
+    height: min(68%, 155vw);
+  }
+  /* Keep the heading readable across the wider building. */
+  .headline {
+    top: 63%;
+    z-index: 1;
+    text-shadow: 0 2px 8px #30081899;
+  }
+  .headline svg {
+    filter: drop-shadow(0 2px 4px #30081899);
+  }
+}
